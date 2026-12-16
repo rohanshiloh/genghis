@@ -10,7 +10,7 @@ Co-authors: Shiloh & Rohan
 
 ## Languages
 
-The English original is written in heroic couplets. The other twenty languages are prose translations. Irish has its own box above the language bar. Use the language bar at the top of the page to switch between them.
+The English original is written in heroic couplets. The other twenty-one languages are prose translations. Irish has its own box above the language bar. Use the language bar at the top of the page to switch between them.
 
 | Language | Script |
 |---|---|
@@ -32,11 +32,12 @@ The English original is written in heroic couplets. The other twenty languages a
 | Japanese (日本語) | Japanese |
 | Persian (فارسی) | Nastaliq, right to left; prose with verse couplets |
 | Arabic (العربية) | Arabic, right to left |
+| Greek (Ελληνικά) | Greek, prose with rhyming couplets in the Cretan mantinada style |
 | Hebrew (עברית) | Hebrew, right to left |
 | Aramaic (ܐܪܡܝܐ) | Classical Syriac, right to left (a shorter telling) |
 | Urdu (اردو) | Nastaliq, right to left |
 
-You can link straight to a language by adding its anchor to the URL: `#gaeilge`, `#ukrainska`, `#mongol`, `#francais`, `#deutsch`, `#nederlands`, `#espanol`, `#portugues`, `#romana`, `#russkiy`, `#polski`, `#kiswahili`, `#hindi`, `#zhongwen`, `#nihongo`, `#farsi`, `#arabiya`, `#ivrit`, `#aramaya` or `#urdu`.
+You can link straight to a language by adding its anchor to the URL: `#gaeilge`, `#ukrainska`, `#mongol`, `#francais`, `#deutsch`, `#nederlands`, `#espanol`, `#portugues`, `#romana`, `#russkiy`, `#polski`, `#kiswahili`, `#hindi`, `#zhongwen`, `#nihongo`, `#farsi`, `#arabiya`, `#ellinika`, `#ivrit`, `#aramaya` or `#urdu`.
 
 ## Files
 
