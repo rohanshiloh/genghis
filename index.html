@@ -168,6 +168,7 @@ h2 .name{font-family:"IM Fell English",Georgia,serif;font-style:italic;letter-sp
       <button type="button" id="btn-ro" data-lang="ro" aria-pressed="false">Română</button>
       <button type="button" id="btn-ru" data-lang="ru" aria-pressed="false" lang="ru">Русский</button>
       <button type="button" id="btn-pl" data-lang="pl" aria-pressed="false">Polski</button>
+      <button type="button" id="btn-uk-eu" data-lang="uk" aria-pressed="false" lang="uk">Українська</button>
     </div>
   </div>
   <div class="lang-group" role="group" aria-label="East Mediterranean">
@@ -3080,8 +3081,8 @@ var LANGS={uk:['Темучин і Борте','#ukrainska'],ga:['Temüjin agus B
 function setLang(l){
   Object.keys(LANGS).forEach(function(k){
     document.getElementById(k).hidden = k!==l;
-    document.getElementById('btn-'+k).setAttribute('aria-pressed', k===l);
   });
+  document.querySelectorAll('button[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===l); });
   document.documentElement.lang = l;
   document.title = LANGS[l][0];
   try{ history.replaceState(null,'', LANGS[l][1] || (location.pathname + location.search)); }catch(e){}
