@@ -15,7 +15,7 @@ The English original is written in heroic couplets. The other twenty-four langua
 | Language | Script |
 |---|---|
 | **Irish (Gaeilge), Galway / Connemara** | Latin, in its own box at the top |
-| **Ukrainian (Українська)** | Cyrillic, in its own blue and yellow box below the Irish |
+| Ukrainian (Українська) | Cyrillic, prose with rhyming couplets; in the European row |
 | Mongolian (Монгол) | Cyrillic |
 | French (Français) | Latin |
 | English | Latin, the verse original |
